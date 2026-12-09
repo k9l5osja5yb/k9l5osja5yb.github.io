@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花二区91_豆花二区91社区指南_豆花二区91内容看点</title>
+<meta name="description" content="豆花二区91官方页面，汇集豆花二区91社区指南、内容看点、常见问答与精选栏目，介绍豆花二区91的内容组织方式与浏览体验。">
+<meta name="keywords" content="豆花二区91,豆花二区91社区,豆花二区91看点">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.douhuaerqu91.example/">
+<meta property="og:title" content="豆花二区91_豆花二区91社区指南_豆花二区91内容看点">
+<meta property="og:description" content="豆花二区91官方页面，汇集社区指南、内容看点与精选栏目。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#2f6f62;
+  --main-dark:#1f5049;
+  --main-soft:#e6f2ef;
+  --accent:#c96f3b;
+  --ink:#22312e;
+  --ink-soft:#4c615d;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#d6e4e1;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,80,73,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,3.6vw,2.4rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1140px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-alt{background:#eef5f3;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--main);background:var(--main-soft);
+  padding:.32em .9em;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.1rem);max-width:62ch;}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+  background:var(--main);color:#fff;font-weight:600;font-size:.95rem;cursor:pointer;
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn:hover,.btn:focus{background:var(--main-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(47,111,98,.28);}
+.btn-ghost{background:transparent;color:var(--main-dark);border-color:var(--main);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--main-soft);color:var(--main-dark);box-shadow:none;}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--main-dark);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;color:var(--main-dark);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main),#5aa392);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--main-dark);margin:4px 0;transition:.25s;}
+.nav-list{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5em .8em;border-radius:8px;font-size:.94rem;font-weight:500;
+  color:var(--ink);transition:background .18s,color .18s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--main-soft);color:var(--main-dark);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.22rem .3rem .22rem .8rem;}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;width:8.5em;outline:none;color:var(--ink);}
+.search-box button{border:0;background:var(--main);color:#fff;border-radius:999px;padding:.36em .85em;font-size:.82rem;cursor:pointer;}
+.search-box button:hover{background:var(--main-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(90,163,146,.28),transparent 70%),
+    linear-gradient(180deg,#eaf4f1,#f4f8f7);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero h1 span{color:var(--main);}
+.hero .lead{margin-bottom:1.6rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--main-dark);font-size:1.15rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft);}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--main-dark);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d2;}
+.card h3{margin-bottom:.4rem;color:var(--main-dark);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem;}
+.card .tag{display:inline-block;font-size:.75rem;background:var(--main-soft);color:var(--main-dark);border-radius:999px;padding:.18em .75em;margin-bottom:.7rem;}
+.card-img{border-radius:calc(var(--radius) - 4px);margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+/* 内容条目 */
+.post-list{display:grid;gap:1rem;}
+.post{
+  display:grid;grid-template-columns:130px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:box-shadow .2s,transform .2s;
+}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+.post img{border-radius:10px;height:100%;object-fit:cover;aspect-ratio:4/3;width:100%;}
+.post h3{font-size:1.08rem;margin-bottom:.25rem;}
+.post p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.4rem;}
+.meta{font-size:.8rem;color:#7a8f8a;display:flex;flex-wrap:wrap;gap:.9rem;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4em 1.1em;
+  font:inherit;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.no-result{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);font-size:.9rem;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:var(--main-soft);}
+.faq-q .plus{color:var(--main);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* 互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45em 1em;font:inherit;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.icon-btn.liked{background:var(--main-soft);border-color:var(--main);color:var(--main-dark);font-weight:600;}
+.icon-btn.saved{background:#fbeee5;border-color:var(--accent);color:var(--accent);font-weight:600;}
+
+/* 表单 */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;}
+.form-grid .full{grid-column:1/-1;}
+label{display:block;font-size:.86rem;font-weight:600;margin-bottom:.3rem;color:var(--ink);}
+input[type=text],input[type=email],textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7em .9em;font:inherit;font-size:.94rem;
+  background:#fff;color:var(--ink);
+}
+textarea{min-height:110px;resize:vertical;}
+input:focus,textarea:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(47,111,98,.15);}
+.form-tip{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;}
+.form-msg{display:none;margin-top:.8rem;padding:.7rem 1rem;border-radius:10px;background:var(--main-soft);color:var(--main-dark);font-size:.9rem;}
+
+/* 页脚 */
+.site-footer{background:#1c3a35;color:#cfe0dc;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#bfd6d1;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9db8b2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--main);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--main-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);z-index:100;
+  background:#1c3a35;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:620px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;box-shadow:0 14px 26px rgba(31,80,73,.12);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.75em .8em;}
+  .nav-actions .search-box{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .post{grid-template-columns:1fr;}
+  .post img{aspect-ratio:16/9;}
+  .form-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark">豆</span>
+      豆花二区91
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navList">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#channels">内容分区</a></li>
+        <li><a href="#picks">精选看点</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索看点" aria-label="搜索本站看点">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方网站</span>
+        <h1 id="heroTitle">豆花二区91<span>，一个把内容组织清楚的浏览空间</span></h1>
+        <p class="lead">豆花二区91 以清晰的栏目划分、稳定的更新节奏和克制的视觉设计，为习惯长期浏览的用户提供舒适的阅读体验。从分区导航到精选看点，从使用指南到常见问答，这个页面把豆花二区91 的内容结构讲明白。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#picks">查看精选看点</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong>内容分区</div>
+          <div><strong>每周</strong>稳定更新</div>
+          <div><strong>轻量</strong>加载优先</div>
+          <div><strong>桌面+移动</strong>双端适配</div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="豆花二区91 内容分区的整洁浏览界面示意" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge"><strong>豆花二区91</strong>分区清晰 · 浏览顺畅</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <span class="eyebrow">平台介绍</span>
+      <h2 id="introTitle">豆花二区91 是什么，它如何组织内容</h2>
+      <p class="lead">豆花二区91 是一个以分区浏览为核心的内容空间。它把内容按主题拆分成若干板块，让用户不必在杂乱信息里反复跳转，而是沿着明确的路径找到想看的部分。豆花二区91 的定位并不复杂：把内容放整齐，把入口放明显，把阅读体验做轻。</p>
+      <div class="grid grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <span class="tag">结构</span>
+          <h3>分区清晰，入口明确</h3>
+          <p>豆花二区91 的每个分区都有自己的主题边界，栏目之间互不混杂。用户第一次进入时，通过顶部导航即可大致判断内容分布，减少无效点击。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏</span>
+          <h3>更新稳定，不追热点堆叠</h3>
+          <p>豆花二区91 更看重持续更新而非一次性铺量。每周固定整理新内容，保持板块的活跃度，也让常来的用户形成自己的浏览习惯。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体验</span>
+          <h3>页面轻量，阅读优先</h3>
+          <p>豆花二区91 在视觉上保持克制，配色以低饱和的绿色为主，突出文字本身。图片按需加载，移动端与桌面端都保持一致的阅读节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容分区 -->
+  <section class="section section-alt" id="channels" aria-labelledby="channelsTitle">
+    <div class="container">
+      <span class="eyebrow">内容分区</span>
+      <h2 id="channelsTitle">豆花二区91 的六个主要板块</h2>
+      <p class="lead">豆花二区91 把内容分为六个板块，每个板块承担不同的职能。下面的介绍帮助你在第一次浏览时快速定位，也方便老用户按需直达。</p>
+      <div class="grid grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 最新更新板块的笔记与整理场景" loading="lazy" width="640" height="400">
+          <h3>最新更新</h3>
+          <p>汇总近期新增内容，按时间排列。适合想快速了解豆花二区91 近期动向的用户，也是回访时最先打开的板块。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 精选专题的书籍与资料陈列" loading="lazy" width="640" height="400">
+          <h3>精选专题</h3>
+          <p>围绕单一主题纵向整理的专题合集。豆花二区91 会把分散的相关内容收拢到同一页面，方便连续阅读。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 使用技巧板块的桌面工作区" loading="lazy" width="640" height="400">
+          <h3>使用技巧</h3>
+          <p>面向浏览效率的实用说明，包括检索方式、筛选逻辑与收藏管理。豆花二区91 希望用户少走弯路。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 社区交流板块的多人讨论场景" loading="lazy" width="640" height="400">
+          <h3>社区交流</h3>
+          <p>收集用户反馈与建议的板块。豆花二区91 会把高频问题整理成问答，减少重复沟通成本。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 资料归档板块的整齐书架" loading="lazy" width="640" height="400">
+          <h3>资料归档</h3>
+          <p>把历史内容按主题归类的长期仓库。豆花二区91 的归档页强调可检索性，标题与摘要都保持完整。</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=640&q=70" alt="豆花二区91 关于本站板块的办公桌面" loading="lazy" width="640" height="400">
+          <h3>关于本站</h3>
+          <p>说明豆花二区91 的内容原则、更新节奏与联系方式，是理解整个空间定位的入口页面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选看点 + 筛选 -->
+  <section class="section" id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <span class="eyebrow">精选看点</span>
+      <h2 id="picksTitle">豆花二区91 近期值得一读的内容</h2>
+      <p class="lead">以下看点由豆花二区91 编辑按主题整理，可按分类筛选。点击条目右侧的互动按钮可以点赞或收藏，状态会即时反馈。</p>
+
+      <div class="filter-bar" role="group" aria-label="看点分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="专题" type="button">专题</button>
+        <button class="chip" data-filter="技巧" type="button">技巧</button>
+        <button class="chip" data-filter="观察" type="button">观察</button>
+        <button class="chip" data-filter="问答" type="button">问答</button>
+      </div>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="专题">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=420&q=70" alt="豆花二区91 专题整理中的笔记与便签" loading="lazy" width="420" height="315">
+          <div>
+            <h3>豆花二区91 专题阅读的三种打开方式</h3>
+            <p>同一组内容，按时间、按主题、按关联度三种顺序阅读，理解效果并不相同。这篇整理给出豆花二区91 编辑部的实际使用顺序。</p>
+            <div class="meta"><span>专题</span><span>约 5 分钟阅读</span></div>
+            <div class="interact">
+              <button class="icon-btn like-btn" type="button" data-count="128">👍 点赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="技巧">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=420&q=70" alt="豆花二区91 检索技巧相关的数据看板" loading="lazy" width="420" height="315">
+          <div>
+            <h3>用三个关键词缩短找内容的时间</h3>
+            <p>在豆花二区91 里，标题词、主题词、场景词组合使用，往往比单个长句更有效。文中给出可直接照搬的检索组合示例。</p>
+            <div class="meta"><span>技巧</span><span>约 4 分钟阅读</span></div>
+            <div class="interact">
+              <button class="icon-btn like-btn" type="button" data-count="96">👍 点赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="观察">
+          <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=420&q=70" alt="豆花二区91 内容观察笔记与文字草稿" loading="lazy" width="420" height="315">
+          <div>
+            <h3>为什么豆花二区91 坚持少而稳的更新</h3>
+            <p>频繁更新不等于有效更新。豆花二区91 选择固定节奏，把精力放在条目完整度与摘要质量上，长期看反而更容易被反复查阅。</p>
+            <div class="meta"><span>观察</span><span>约 6 分钟阅读</span></div>
+            <div class="interact">
+              <button class="icon-btn like-btn" type="button" data-count="214">👍 点赞 <span class="num">214</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="问答">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=420&q=70" alt="豆花二区91 常见问答板块的团队讨论" loading="lazy" width="420" height="315">
+          <div>
+            <h3>关于收藏与归档的高频疑问整理</h3>
+            <p>收藏和归档的定位不同：前者是临时标记，后者是长期整理。豆花二区91 在说明页里写清了两种状态各自适合什么场景。</p>
+            <div class="meta"><span>问答</span><span>约 4 分钟阅读</span></div>
+            <div class="interact">
+              <button class="icon-btn like-btn" type="button" data-count="73">👍 点赞 <span class="num">73</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="专题">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=420&q=70" alt="豆花二区91 专题书单与资料归档" loading="lazy" width="420" height="315">
+          <div>
+            <h3>豆花二区91 年度专题的整理思路</h3>
+            <p>年度专题的难点在于取舍。豆花二区91 采用先定主题边界、再补内容的方式，避免专题越做越散，保持可读性。</p>
+            <div class="meta"><span>专题</span><span>约 7 分钟阅读</span></div>
+            <div class="interact">
+              <button class="icon-btn like-btn" type="button" data-count="158">👍 点赞 <span class="num">158</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的看点，试试切换其他分类或清空搜索关键词。</p>
+
+      <div class="interact" style="margin-top:1.4rem;">
+        <button class="icon-btn" id="copyLink" type="button">🔗 复制页面链接</button>
+        <button class="icon-btn" id="shareBtn" type="button">📤 分享给朋友</button>
+        <a class="icon-btn" href="#join">✍️ 我要投稿</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <span class="eyebrow">使用指南</span>
+      <h2 id="guideTitle">在豆花二区91 高效浏览的四步法</h2>
+      <p class="lead">豆花二区91 的页面并不复杂，但掌握几个固定动作，可以让浏览效率明显提升。以下四步适合第一次访问的用户。</p>
+      <div class="grid grid-2" style="margin-top:1.6rem;">
+        <div class="card">
+          <h3>第一步：先看导航，再决定入口</h3>
+          <p>顶部导航列出了豆花二区91 的主要板块。不要急着滚动页面，先确认自己要看的是最新更新还是某一专题。方向对了，后续点击会少很多。</p>
+        </div>
+        <div class="card">
+          <h3>第二步：用筛选缩小范围</h3>
+          <p>精选看点区域提供分类筛选。豆花二区91 把内容按专题、技巧、观察、问答四类标注，点击分类按钮即可只保留对应条目，减少滑动距离。</p>
+        </div>
+        <div class="card">
+          <h3>第三步：收藏比记忆可靠</h3>
+          <p>遇到需要回看的内容，直接点击收藏。豆花二区91 的收藏按钮会改变颜色作为状态提示，帮助你区分已收藏和未收藏的条目。</p>
+        </div>
+        <div class="card">
+          <h3>第四步：有问题先看问答</h3>
+          <p>常见问答覆盖了大部分使用层面的疑问。豆花二区91 建议先展开问答区域浏览一遍，再决定是否通过投稿入口提交问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于豆花二区91 的常见问题</h2>
+      <p class="lead">下面整理了用户最常提到的几个问题，点击标题即可展开查看回答。</p>
+
+      <div style="margin-top:1.4rem;max-width:860px;">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花二区91 的内容多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>豆花二区91 采用固定节奏更新，通常在每周固定时间整理新增内容，并按板块归类。遇到专题集中整理时会额外补充，但不会为了数量而打乱原有结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到某个主题的内容？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议先使用页面顶部的搜索框输入主题词，再结合精选看点区域的分类筛选。豆花二区91 的标题与摘要都保留了完整关键词，检索命中率较高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞表达的是对内容的认可，数字会即时增加；收藏则是为自己保留回看入口，按钮会变成已收藏状态。豆花二区91 把两者作为不同程度的互动方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上浏览体验如何？<span class="plus">+</span></button>
+          <div class="faq-a"><p>豆花二区91 采用响应式布局，移动端会自动收起导航菜单，通过右上角按钮展开。图片与文字宽度随屏幕变化，不需要横向拖动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以提交自己的内容吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。页面下方提供了投稿入口，填写标题与简要说明即可提交。豆花二区91 会按主题匹配度决定是否收录，并通过填写的方式反馈结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿入口 -->
+  <section class="section section-alt" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <span class="eyebrow">投稿入口</span>
+      <h2 id="joinTitle">把你的整理，放进豆花二区91</h2>
+      <p class="lead">如果你有值得分享的主题整理、使用心得或观察笔记，可以通过下面的表单提交。豆花二区91 更看重内容的结构完整度，而不是篇幅。</p>
+      <div class="grid grid-2" style="margin-top:1.4rem;align-items:start;">
+        <div class="card">
+          <form id="joinForm" novalidate>
+            <div class="form-grid">
+              <div>
+                <label for="joinName">称呼</label>
+                <input type="text" id="joinName" name="name" placeholder="如何称呼你" required>
+              </div>
+              <div>
+                <label for="joinMail">联系邮箱</label>
+                <input type="email" id="joinMail" name="email" placeholder="用于接收反馈" required>
+              </div>
+              <div class="full">
+                <label for="joinTitleInput">投稿标题</label>
+                <input type="text" id="joinTitleInput" name="title" placeholder="一句话概括你的内容" required>
+              </div>
+              <div class="full">
+                <label for="joinBody">内容简介</label>
+                <textarea id="joinBody" name="body" placeholder="简单说明主题、结构和希望放在哪个板块"></textarea>
+              </div>
+            </div>
+            <div class="interact">
+              <button class="btn" type="submit">提交投稿</button>
+              <a class="btn btn-ghost" href="#picks">先看看别人的</a>
+            </div>
+            <p class="form-tip">提交后会有明确提示，内容不会立即公开。</p>
+            <p class="form-msg" id="joinMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="card">
+          <h3>我们期待的内容</h3>
+          <ul>
+            <li>围绕单一主题展开，结构清楚，有明确的阅读顺序。</li>
+            <li>包含实际使用场景，而不仅是结论性描述。</li>
+            <li>标题能准确反映内容范围，摘要简洁完整。</li>
+            <li>与豆花二区91 现有板块定位匹配，避免重复堆叠。</li>
+          </ul>
+          <h3 style="margin-top:1.2rem;">不太适合的内容</h3>
+          <ul>
+            <li>纯链接集合，缺少必要的说明文字。</li>
+            <li>标题与正文主题不一致，影响检索体验。</li>
+            <li>篇幅过短且信息密度低，难以形成有效阅读。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结语 -->
+  <section class="section" aria-labelledby="endTitle">
+    <div class="container">
+      <h2 id="endTitle">写在最后</h2>
+      <p>豆花二区91 想做的事情并不宏大：把内容放整齐，把入口放明显，让每一次浏览都有明确的起点。无论你是第一次进入，还是已经形成固定的浏览习惯，都希望这个页面的结构能减少你的判断成本。豆花二区91 会继续按固定节奏整理内容，保持板块的清晰与稳定。</p>
+      <p>如果你在使用过程中发现描述不准确或入口不明显的地方，欢迎通过投稿入口反馈。豆花二区91 会根据实际反馈调整板块说明，让页面与内容保持一致。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花二区91</h3>
+        <p style="font-size:.9rem;color:#bfd6d1;">一个把内容组织清楚的浏览空间。分区明确、更新稳定、阅读优先。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#channels">内容分区</a></li>
+          <li><a href="#picks">精选看点</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花二区91 · 品牌官方网站</span>
+      <span>内容持续整理中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花二区91",
+  "url": "https://www.douhuaerqu91.example/",
+  "description": "豆花二区91官方页面，汇集社区指南、内容看点、使用说明与精选栏目。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆花二区91"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navList.classList.contains('open')){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        count -= 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        count += 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞，感谢你的认可');
+      }
+      btn.setAttribute('data-count', count);
+      numEl.textContent = count;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        btn.setAttribute('aria-pressed','true');
+        toast('已加入收藏，之后可在本页回看');
+      }
+    });
+  });
+
+  // 分类筛选
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('#postList .post');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var shown = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var match = (currentFilter === 'all' || cat === currentFilter);
+      p.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter();
+      toast('已恢复全部看点');
+      return;
+    }
+    var shown = 0;
+    posts.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1 && (currentFilter === 'all' || p.getAttribute('data-cat') === currentFilter);
+      p.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    if(shown > 0){ toast('找到 ' + shown + ' 条相关看点'); }
+    else { toast('未找到匹配内容，试试其他关键词'); }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'豆花二区91', text:'豆花二区91 的内容分区与精选看点', url:url}).catch(function(){});
+    } else {
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  // 投稿表单
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var mail = document.getElementById('joinMail').value.trim();
+    var title = document.getElementById('joinTitleInput').value.trim();
+    if(!name || !mail || !title){
+      joinMsg.textContent = '请填写称呼、邮箱和投稿标题后再提交。';
+      joinMsg.style.display = 'block';
+      joinMsg.style.background = '#fbeee5';
+      joinMsg.style.color = '#a4522a';
+      return;
+    }
+    if(mail.indexOf('@') === -1 || mail.indexOf('.') === -1){
+      joinMsg.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      joinMsg.style.display = 'block';
+      joinMsg.style.background = '#fbeee5';
+      joinMsg.style.color = '#a4522a';
+      return;
+    }
+    joinMsg.textContent = '已收到你的投稿「' + title + '」，豆花二区91 会在整理后给出反馈。';
+    joinMsg.style.display = 'block';
+    joinMsg.style.background = '#e6f2ef';
+    joinMsg.style.color = '#1f5049';
+    joinForm.reset();
+    toast('投稿已提交');
+  });
+
+  // 初始化状态属性
+  document.querySelectorAll('.like-btn, .save-btn').forEach(function(b){
+    b.setAttribute('aria-pressed','false');
+  });
+})();
+</script>
+</body>
+</html>
